@@ -1,0 +1,15 @@
+/* Bootstrap 3 */
+.vscomp-ele {
+  max-width: none !important;
+}
+.vscomp-toggle-button {
+  margin-top: -7px !important;
+  border: none !important;
+  height: 32px !important;
+}
+.vscomp-wrapper.focused .vscomp-toggle-button, .vscomp-wrapper:focus .vscomp-toggle-button {
+  box-shadow: none !important;
+}
+.vscomp-dropbox-container {
+  z-index: 1000 !important;
+}

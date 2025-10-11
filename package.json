@@ -1,0 +1,27 @@
+{
+  "name": "ngx-virtual-select",
+  "version": "0.0.2",
+  "description": "Integrate Virtual Select in Angular.",
+  "author": "Davis Gomez (zinetnorf)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zinetnorf/ngx-virtual-select.git"
+  },
+  "keywords": [
+    "zinetnorf",
+    "angular",
+    "virtual-select",
+    "virtual-select-angular",
+    "ngx-virtual-select",
+    "ngx-virtual-select-dvx"
+  ],
+  "peerDependencies": {
+    "@angular/common": "^17.0.0",
+    "@angular/core": "^17.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
